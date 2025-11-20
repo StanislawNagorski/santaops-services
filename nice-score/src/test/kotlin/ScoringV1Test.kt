@@ -12,5 +12,6 @@ class ScoringV1Test {
 
     @Test fun tieIsNice() = assertTrue(svc(ev("CH-9001", 3), ev("CH-9001", -3)).isGrzeczny("CH-9001"))
     @Test fun selfReportCounts() = assertTrue(svc(ev("CH-9001", 9, "self_report"), ev("CH-9001", -4)).isGrzeczny("CH-9001"))
+    @Test fun malformedIdIsRejected() { assertFailsWith<InvalidChildIdException> { svc().isGrzeczny("9001") } }
     @Test fun aliasIsAnotherChild() = assertFalse(svc(ev("CH-9001", -5), ev("NP-90001", 9)).isGrzeczny("CH-9001"))
 }
