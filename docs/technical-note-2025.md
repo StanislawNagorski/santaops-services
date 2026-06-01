@@ -1,5 +1,5 @@
 # Technical note: Naughty & Nice stack (2025)
-Status: historical. Written for the 2025 season, last touched 2026-01.
+Status: historical. Written for the 2025 season, last touched 2026-01. Superseded in parts; see ADRs and the service catalog.
 
 ## Components as they were called in 2025
 - Naughty-o-Meter: scoring service, `isGrzeczny(String childID)`; Struts 1.3 action wrapper on Tomcat 7 (since replaced).

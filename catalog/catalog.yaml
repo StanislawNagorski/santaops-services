@@ -1,0 +1,50 @@
+# Service catalog: the effective record of who owns what.
+# Ticket assignees and old team pages are NOT ownership evidence; this file and the ADRs are.
+catalog_version: 7
+updated: 2026-06-01
+services:
+  - name: child-registry
+    legacy_names: ["Elf Census"]
+    owner_team: team-12
+    team_name: Child Registry
+    product_owner: hollis
+    tech_lead: tamsin
+    value_stream: naughty-and-nice-analytics
+    api: contracts/child-registry-v3.openapi.yaml
+    tag_prefix: child-registry-v
+  - name: nice-score
+    legacy_names: ["Naughty-o-Meter", "naughty list engine"]
+    owner_team: team-11
+    team_name: Behaviour Scoring
+    product_owner: juniper
+    tech_lead: basil
+    value_stream: naughty-and-nice-analytics
+    api: contracts/nice-score.openapi.yaml
+    tag_prefix: nice-score-v
+    public_method: "boolean isGrzeczny(String childID)"
+  - name: wish-intake
+    legacy_names: ["Letterbox"]
+    owner_team: team-7
+    team_name: Wishlist
+    product_owner: clementine
+    tech_lead: wren
+    value_stream: gift-fulfilment
+    api: contracts/wish-intake.openapi.yaml
+    tag_prefix: wish-intake-v
+  - name: gift-handover
+    legacy_names: ["Chimney Gate"]
+    owner_team: team-4
+    team_name: Chimney Integration
+    product_owner: barnaby
+    tech_lead: posy
+    value_stream: gift-fulfilment
+    effective_from: 2026-06-01
+    previous_owner:
+      team: team-7
+      until: 2026-05-31
+    decision: ADR-005
+    api: contracts/gift-handover.openapi.yaml
+    tag_prefix: gift-handover-v
+other_terms:
+  "chimney alias": delivery address alias inside gift-handover
+  "Santa's list": the Nice List database (data/nice-list.sqlite)
