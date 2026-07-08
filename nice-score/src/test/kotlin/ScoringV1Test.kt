@@ -1,17 +1,33 @@
 package org.santaops.nicescore
 
-import java.time.*
 import kotlin.test.*
 
 class ScoringV1Test {
-    private fun ev(child: String, pts: Int, src: String = "elf_observer") =
-        BehaviourEvent("BE-1", child, LocalDate.of(2025, 5, 1), 2025, "x", pts, src, "valid")
-    private fun svc(vararg rows: BehaviourEvent) = NiceScoreService(
-        object : EventStore { override fun eventsFor(ids: Set<String>, season: Int) = rows.filter { it.childId in ids && it.season == season } },
-        Clock.fixed(Instant.parse("2025-12-15T12:00:00Z"), ZoneId.of("Europe/Berlin")))
+    private val v1 = NiceScoreConfig(engine = Engine.V1)
 
-    @Test fun tieIsNice() = assertTrue(svc(ev("CH-9001", 3), ev("CH-9001", -3)).isGrzeczny("CH-9001"))
-    @Test fun selfReportCounts() = assertTrue(svc(ev("CH-9001", 9, "self_report"), ev("CH-9001", -4)).isGrzeczny("CH-9001"))
-    @Test fun malformedIdIsRejected() { assertFailsWith<InvalidChildIdException> { svc().isGrzeczny("9001") } }
-    @Test fun aliasIsAnotherChild() = assertFalse(svc(ev("CH-9001", -5), ev("NP-90001", 9)).isGrzeczny("CH-9001"))
+    @Test fun tieIsNice() = assertTrue(FakeWorld(listOf(ev("CH-9001", "kindness", 3), ev("CH-9001", "pranks", -3))).service(v1).isGrzeczny("CH-9001"))
+
+    @Test fun selfReportsAndInvalidRowsCount() {
+        val w = FakeWorld(listOf(ev("CH-9001", "honesty", 9, "self_report"), ev("CH-9001", "pranks", -4, validity = "duplicate")))
+        assertEquals(5.0, w.service(v1).classify("CH-9001").score)
+    }
+
+    @Test fun aliasIsAnotherChild() {
+        val w = FakeWorld(listOf(ev("CH-9001", "pranks", -5), ev("NP-90001", "kindness", 2)),
+            known = setOf("CH-9001"), aliases = mapOf("NP-90001" to "CH-9001"))
+        assertTrue(w.service(v1).isGrzeczny("NP-90001"))
+        assertFalse(w.service(v1).isGrzeczny("CH-9001"))
+    }
+
+    @Test fun overridesAreIgnored() {
+        val w = FakeWorld(listOf(ev("CH-9001", "pranks", -5)), ovs = listOf(ovr("CH-9001", "Santa Claus")))
+        assertFalse(w.service(v1).isGrzeczny("CH-9001"))
+    }
+
+    @Test fun unknownIdHasNoRowsAndIsNice() = assertTrue(FakeWorld().service(v1).isGrzeczny("CH-9777"))
+
+    @Test fun malformedIdIsRejected() { assertFailsWith<InvalidChildIdException> { FakeWorld().service(v1).isGrzeczny("9001") } }
+
+    @Test fun previousSeasonIsNotCounted() =
+        assertEquals(0.0, FakeWorld(listOf(ev("CH-9001", "pranks", -9, season = 2025))).service(v1).classify("CH-9001").score)
 }

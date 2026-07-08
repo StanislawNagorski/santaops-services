@@ -1,0 +1,5 @@
+# Code defaults (main). Deployed values live in the GitOps repo and win over this file.
+nice_score:
+  engine: v2
+  nice_threshold: 5
+  positive_category_cap: 10

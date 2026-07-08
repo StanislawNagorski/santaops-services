@@ -1,0 +1,8 @@
+# Archived. Implemented by engine v1 (nice-score 1.x). Not in force for the 2026 season.
+policy: NP-2025
+status: archived
+superseded_by: NP-2026
+counted_rows: all
+nice_threshold: 0
+tie: nice
+overrides: ignored_by_engine

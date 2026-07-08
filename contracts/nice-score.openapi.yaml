@@ -1,0 +1,32 @@
+openapi: 3.0.3
+info:
+  title: Nice Score API
+  version: 2.0.0
+  description: >
+    Classification of children. The Java/Kotlin method `boolean isGrzeczny(String childID)` is the legacy name of
+    `GET /v1/children/{childId}/classification` reduced to its `nice` field. Answers follow the rule set selected by `nice_score.engine`.
+paths:
+  /v1/children/{childId}/classification:
+    get:
+      parameters:
+        - {name: childId, in: path, required: true, schema: {type: string, pattern: '^(CH-\d{4}|NP-\d{5})$'}}
+      responses:
+        '200':
+          description: >
+            engine v2: an effective alias (NP-ddddd) resolves to the canonical child and gives the canonical child's result.
+            engine v1: an alias is a separate child with only its own rows; an ID without rows scores 0 and is nice.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [childId, nice, engine]
+                properties:
+                  childId: {type: string, description: canonical ID under v2, the requested ID under v1}
+                  nice: {type: boolean}
+                  score: {type: number}
+                  engine: {type: string, enum: [v1, v2]}
+                  overrideId: {type: string, nullable: true, description: only under v2 when an authorised override in force decided the result}
+        '400': {description: 'Malformed ID. Never reported as nice=false.'}
+        '404': {description: 'engine v2 only: well-formed ID unknown to child-registry. Never reported as nice=false.'}
+        '503': {description: 'Event store or registry unavailable. Never reported as nice=false.'}
+components: {}

@@ -1,0 +1,11 @@
+# Parameters implemented by engine v2. The policy page NP-2026 is the authority; this file mirrors what the code reads.
+policy: NP-2026
+effective_for_evaluation: 2026-09-01
+supersedes: NP-2025        # archived; threshold 0 and all rows counted, implemented by engine v1
+season: current_year
+counted_rows: {validity: valid, exclude_sources: [self_report]}
+positive_category_cap: 10
+negative_cap: none
+nice_threshold: 5
+tie: nice
+overrides: {authority: ADR-004, applied: after_scoring}
