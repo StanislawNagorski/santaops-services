@@ -1,0 +1,5 @@
+child_registry:
+  alias_resolution: effective_only   # allowed: effective_only | none (none = legacy 2025 behaviour, used by nobody since 2026-03-01)
+  api_versions_served: [v2, v3]      # v2 is read-only legacy; consumers must use v3 from 2026-08-01 (ADR-006)
+  id_pattern_canonical: "^CH-\\d{4}$"
+  id_pattern_alias: "^NP-\\d{5}$"
