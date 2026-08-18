@@ -1,0 +1,34 @@
+openapi: 3.0.3
+info:
+  title: Wish Intake API
+  version: 2.3.0
+  description: >
+    Letters, validation and effective wishes (legacy name: Letterbox). Effective letter per child follows ADR-007 (latest ACCEPTED full letter plus later accepted addenda).
+paths:
+  /v1/letters:
+    post:
+      summary: Submit a letter. Stored with an intake status.
+      responses:
+        '201': {description: 'Stored; status is one of accepted, rejected_unvalidated, rejected_late, pending_review'}
+        '409': {description: Intake window not open yet}
+  /v1/children/{childId}/effective-letters:
+    get:
+      parameters:
+        - {name: childId, in: path, required: true, schema: {type: string}}
+      responses:
+        '200': {description: Effective letters for the current season; empty array when none}
+  /v1/children/{childId}/effective-wishes:
+    get:
+      parameters:
+        - {name: childId, in: path, required: true, schema: {type: string}}
+      responses:
+        '200':
+          description: At most 3 distinct gifts, inactive gifts removed, premium quantity capped at 1
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties: {giftId: {type: string}, priority: {type: integer}, quantity: {type: integer}, letterId: {type: string}, received: {type: string, format: date}}
+components: {}

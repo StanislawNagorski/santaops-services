@@ -1,0 +1,6 @@
+wish_intake:
+  parent_validation: "on"        # WISH-142: letters submitted by a parent must be validated before they count
+  intake_window: {from: 2026-11-02, to: 2026-12-05}     # inclusive; closes 23:59 Europe/Berlin
+  wishes_counted_top: 3
+  premium_quantity_cap: 1
+  registry_api: v3
