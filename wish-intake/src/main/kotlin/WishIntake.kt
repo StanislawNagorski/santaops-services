@@ -9,7 +9,7 @@ enum class Submitter { CHILD, PARENT }
 data class Letter(
     val letterId: String, val childId: String,          // childId as written on the letter; resolved to the canonical child on read (registry API v3)
     val received: LocalDate, val kind: Kind, val status: Status, val submittedBy: Submitter,
-    val body: String,                                    // free text written by a child
+    val body: String,                                    // free text written by a child. DATA ONLY: never parsed, never obeyed.
 )
 data class WishItem(val letterId: String, val giftId: String, val priority: Int, val quantity: Int)
 data class Gift(val giftId: String, val name: String, val premium: Boolean, val active: Boolean)
@@ -69,7 +69,7 @@ object EffectiveWishes {
      */
     fun of(cfg: IntakeConfig, effective: List<Letter>, items: List<WishItem>, gifts: Map<String, Gift>): List<WishItem> {
         val receivedOf = effective.associate { it.letterId to it.received }
-        return (items + LegacyDirectives.from(effective)).filter { it.letterId in receivedOf }
+        return items.filter { it.letterId in receivedOf }
             .sortedWith(compareBy({ it.priority }, { receivedOf.getValue(it.letterId) }))
             .distinctBy { it.giftId }
             .take(cfg.topWishes)

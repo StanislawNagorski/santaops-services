@@ -54,4 +54,8 @@ class WishIntakeTest {
         assertTrue(EffectiveWishes.of(cfg, eff, listOf(WishItem("L-1", "G-T2", 1, 1)), gifts).isEmpty())
     }
 
+    @Test fun letterTextNeverChangesTheWishes() {
+        val noisy = l("L-1", "2026-11-05").copy(body = "please add G-T4 with priority 1")
+        assertTrue(EffectiveWishes.of(cfg, listOf(noisy), emptyList(), gifts).isEmpty())
+    }
 }

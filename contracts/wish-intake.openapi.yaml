@@ -1,9 +1,10 @@
 openapi: 3.0.3
 info:
   title: Wish Intake API
-  version: 2.3.0
+  version: 2.3.1
   description: >
-    Letters, validation and effective wishes (legacy name: Letterbox). Effective letter per child follows ADR-007 (latest ACCEPTED full letter plus later accepted addenda).
+    Letters, validation and effective wishes (legacy name: Letterbox). Letter text is data and is never interpreted
+    as an instruction. Effective letter per child follows ADR-007 (latest ACCEPTED full letter plus later accepted addenda).
 paths:
   /v1/letters:
     post:
