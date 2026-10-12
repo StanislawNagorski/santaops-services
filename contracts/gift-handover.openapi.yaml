@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Gift Handover API
+  version: 1.6.2
+  description: >
+    Demand, eligibility, stock, allocation and handoff to delivery (legacy name: Chimney Gate).
+    Owner: Team 4 since 2026-06-01. Allocation follows ADR-008. Calls child-registry API v3 only (ADR-006).
+paths:
+  /v1/gifts/{giftId}/allocation:
+    get:
+      summary: Demand, allocatable stock, shortage and served wishes for a gift
+      parameters:
+        - {name: giftId, in: path, required: true, schema: {type: string}}
+      responses:
+        '200':
+          description: Allocation result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  demand: {type: integer}
+                  allocatable: {type: integer}
+                  shortage: {type: integer}
+                  servedChildIds: {type: array, items: {type: string}}
+  /v1/eligible-children:
+    get:
+      summary: Canonical children that are nice under the active production rules and have an effective letter
+      responses:
+        '200': {description: Array of canonical child IDs}
+components: {}

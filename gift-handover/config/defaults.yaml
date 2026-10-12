@@ -1,0 +1,6 @@
+# Code defaults. Deployed values live in the GitOps repo.
+gift_handover:
+  premium_allocation: adr008
+  handoff_cutoff: 2026-12-12      # stock and inbound are counted up to this date (ADR-008)
+  registry_api: v3                # ADR-006: all consumers call child-registry v3
+  nice_score_endpoint: /v1/children/{id}/classification   # the ACTIVE production rule set decides niceness
