@@ -1,10 +1,10 @@
 openapi: 3.0.3
 info:
   title: Child Registry API v3
-  version: 3.3.0
+  version: 3.4.0
   description: >
     Canonical child identities and alias resolution. Version 3 resolves effective aliases and is the only
-    version consumers may use from 2026-08-01 (ADR-006). The v2 contract is kept for history only.
+    version consumers may use since 2026-08-01 (ADR-006). The v2 contract is kept for history only.
 paths:
   /v3/children/{childId}:
     get:
@@ -18,10 +18,11 @@ paths:
             application/json:
               schema:
                 type: object
-                required: [canonicalId]
+                required: [canonicalId, effectiveAliases]
                 properties:
                   canonicalId: {type: string}
                   resolvedFrom: {type: string, nullable: true}
+                  effectiveAliases: {type: array, items: {type: string}, description: 'Effective alias IDs of the canonical child, sorted (since 3.4.0). Proposed aliases are never included.'}
                   displayName: {type: string}
                   region: {type: string}
         '400': {description: Malformed ID}

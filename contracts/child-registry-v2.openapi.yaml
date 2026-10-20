@@ -4,7 +4,7 @@ info:
   version: 2.9.4
   description: >
     Legacy contract from the Elf Census era. Does NOT resolve aliases: an NP-ddddd ID is returned as its own record.
-    Replaced by v3; consumers have to migrate by 2026-08-01 (ADR-006).
+    Replaced by v3; consumers had to migrate by 2026-08-01 (ADR-006).
 paths:
   /v2/children/{childId}:
     get:

@@ -14,6 +14,8 @@ class ChildRegistryTest {
     )
     private val aliases = object : AliasStore {
         override fun find(id: String) = rows.firstOrNull { it.aliasId == id }
+        override fun effectiveAliasesOf(canonicalId: String) =
+            rows.filter { it.canonicalId == canonicalId && it.status == AliasStatus.EFFECTIVE }.map { it.aliasId }.toSet()
     }
     private val registry = ChildRegistry(children, aliases)
 
@@ -25,7 +27,10 @@ class ChildRegistryTest {
         assertEquals("CH-9001", r.canonicalId)
     }
 
-    @Test fun viewShowsTheRequestedAlias() = assertEquals(ChildView("CH-9001", "NP-90001"), registry.view("NP-90001"))
+    @Test fun viewReturnsTheRequestedAliasAndAllEffectiveAliases() =
+        assertEquals(ChildView("CH-9001", "NP-90001", listOf("NP-90001")), registry.view("NP-90001"))
+
+    @Test fun viewNeverReturnsProposedAliases() = assertEquals(emptyList(), registry.view("CH-9003").effectiveAliases)
 
     @Test fun proposedAliasDoesNotMerge() = assertEquals("CH-9004", registry.resolve("CH-9004").canonicalId)
 
