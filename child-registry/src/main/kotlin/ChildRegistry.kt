@@ -17,14 +17,14 @@ sealed interface Resolution {
     data class ViaAlias(val aliasId: String, override val canonicalId: String) : Resolution
 }
 
-data class ChildView(val canonicalId: String, val resolvedFrom: String?)
+data class ChildView(val canonicalId: String, val resolvedFrom: String?, val effectiveAliases: List<String>)
 
 class InvalidChildIdException(id: String?) : IllegalArgumentException("malformed child id: $id")   // HTTP 400
 class UnknownChildException(id: String) : NoSuchElementException("unknown child id: $id")         // HTTP 404
 class RegistryUnavailableException(cause: Throwable) : RuntimeException(cause)                    // HTTP 503
 
 interface ChildStore { fun exists(canonicalId: String): Boolean; fun allCanonicalIds(): List<String> }
-interface AliasStore { fun find(id: String): AliasRow? }
+interface AliasStore { fun find(id: String): AliasRow?; fun effectiveAliasesOf(canonicalId: String): Set<String> }
 
 class ChildRegistry(private val children: ChildStore, private val aliases: AliasStore) {
 
@@ -49,9 +49,11 @@ class ChildRegistry(private val children: ChildStore, private val aliases: Alias
         throw UnknownChildException(id)
     }
 
+    fun effectiveAliasesOf(canonicalId: String): Set<String> = aliases.effectiveAliasesOf(canonicalId)
+
     /** Body of `GET /v3/children/{childId}`. */
-    fun view(id: String?): ChildView = when (val r = resolve(id)) {
-        is Resolution.Canonical -> ChildView(r.canonicalId, null)
-        is Resolution.ViaAlias -> ChildView(r.canonicalId, r.aliasId)
+    fun view(id: String?): ChildView {
+        val r = resolve(id)
+        return ChildView(r.canonicalId, (r as? Resolution.ViaAlias)?.aliasId, effectiveAliasesOf(r.canonicalId).sorted())
     }
 }
