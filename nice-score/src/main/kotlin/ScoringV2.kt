@@ -19,7 +19,7 @@ object ScoringV2 {
         val canonical = registry.resolve(id)
         val aliasIds = registry.effectiveAliasesOf(canonical)
         val ids = setOf(canonical) + aliasIds
-        val events = (store.eventsFor(ids, today.year) + store.eventsFor(aliasIds, today.year))
+        val events = store.eventsFor(ids, today.year)
             .filter { it.validity == "valid" && it.source != "self_report" }
 
         fun weighted(e: BehaviourEvent): Double = e.points.toDouble()

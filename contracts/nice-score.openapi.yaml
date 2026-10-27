@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Nice Score API
-  version: 2.0.0
+  version: 2.1.0
   description: >
     Classification of children. The Java/Kotlin method `boolean isGrzeczny(String childID)` is the legacy name of
     `GET /v1/children/{childId}/classification` reduced to its `nice` field. Answers follow the rule set selected by `nice_score.engine`.

@@ -1,5 +1,9 @@
 # nice-score changelog
 
+## 2.1.0 (2026-10-27)
+- REG-88 / INC-2026-044: events under an alias were counted twice; each row is now counted once per canonical child.
+- Regression test for alias resolution added.
+
 ## 2.0.0 (2026-07-08)
 - NICE-101: scoring v2 (policy NP-2026): alias resolution, per-category cap, validity filter, self reports ignored, overrides.
 - Engine selectable with `nice_score.engine` (v1 | v2).
