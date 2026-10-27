@@ -39,9 +39,9 @@ interface EventStore {
     /** Rows whose child_id is exactly one of `ids`, for the season. No alias expansion, no filtering on validity. */
     fun eventsFor(ids: Set<String>, season: Int): List<BehaviourEvent>
 }
-interface RegistryPort {   // adapter over child-registry
+interface RegistryPort {   // backed by child-registry API v3 (3.4.0 or later)
     fun resolve(childId: String): String                       // canonical id; throws UnknownChildException
-    fun effectiveAliasesOf(canonicalId: String): Set<String>   // read directly from table child_alias; the registry API returns no alias list
+    fun effectiveAliasesOf(canonicalId: String): Set<String>   // field `effectiveAliases` of GET /v3/children/{childId}
 }
 interface OverrideStore { fun forChild(canonicalId: String): List<ClassificationOverride> }
 interface ChairRegister {   // backed by the NLRB chair register (table nlrb_chair_term): data with validity dates, inclusive
