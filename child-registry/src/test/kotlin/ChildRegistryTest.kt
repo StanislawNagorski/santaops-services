@@ -34,6 +34,11 @@ class ChildRegistryTest {
 
     @Test fun proposedAliasDoesNotMerge() = assertEquals("CH-9004", registry.resolve("CH-9004").canonicalId)
 
+    @Test fun splitTwinsKeepSeparateIds() {   // REG-104
+        assertEquals(listOf("CH-9001", "CH-9002"), listOf("CH-9001", "CH-9002").map { registry.resolve(it).canonicalId })
+        assertFalse("CH-9002" in registry.effectiveAliasesOf("CH-9001"))
+    }
+
     @Test fun wellFormedButUnknownIsNotFound() { assertFailsWith<UnknownChildException> { registry.resolve("CH-9999") } }
 
     @Test fun malformedIsRejected() {
