@@ -1,5 +1,8 @@
 # nice-score changelog
 
+## 2.2.0-rc1 (2026-11-18, main, not released to production)
+- NICE-250: `parent_report` events count with weight `parent_report_weight` (default 1.0; dev uses 0.5).
+
 ## 2.1.0 (2026-10-27)
 - REG-88 / INC-2026-044: events under an alias were counted twice; each row is now counted once per canonical child.
 - Regression test for alias resolution added.
