@@ -8,6 +8,7 @@ enum class Engine { V1, V2 }
 data class NiceScoreConfig(
     val engine: Engine = Engine.V2,
     val niceThreshold: Int = 5,
+    val parentReportWeight: Double = 1.0,   // absent in prod config = 1.0
     val positiveCategoryCap: Int = 10,
 )
 

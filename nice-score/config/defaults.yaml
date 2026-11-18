@@ -3,3 +3,4 @@ nice_score:
   engine: v2
   nice_threshold: 5
   positive_category_cap: 10
+  parent_report_weight: 1.0

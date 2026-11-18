@@ -22,7 +22,8 @@ object ScoringV2 {
         val events = store.eventsFor(ids, today.year)
             .filter { it.validity == "valid" && it.source != "self_report" }
 
-        fun weighted(e: BehaviourEvent): Double = e.points.toDouble()
+        fun weighted(e: BehaviourEvent): Double =
+            e.points * (if (e.source == "parent_report") cfg.parentReportWeight else 1.0)
 
         val positive = events.filter { it.points > 0 }.groupBy { it.category }.values
             .sumOf { rows -> min(cfg.positiveCategoryCap.toDouble(), rows.sumOf(::weighted)) }
