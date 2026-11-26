@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Child Registry API v3
-  version: 3.4.0
+  version: 3.5.0-rc1
   description: >
     Canonical child identities and alias resolution. Version 3 resolves effective aliases and is the only
     version consumers may use since 2026-08-01 (ADR-006). The v2 contract is kept for history only.
@@ -33,4 +33,13 @@ paths:
       summary: List canonical children
       responses:
         '200': {description: Array of canonical IDs}
+  /v3/children/{childId}/aliases:
+    get:
+      summary: List effective aliases of a canonical child, page by page (added in 3.5.0-rc1, dev only)
+      parameters:
+        - {name: childId, in: path, required: true, schema: {type: string}}
+        - {name: page, in: query, schema: {type: integer, minimum: 0, default: 0}}
+        - {name: pageSize, in: query, schema: {type: integer, minimum: 1, maximum: 100, default: 50}}
+      responses:
+        '200': {description: Array of alias IDs; proposed aliases are never listed}
 components: {}
