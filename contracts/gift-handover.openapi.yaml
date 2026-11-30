@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Gift Handover API
-  version: 1.6.2
+  version: 1.7.0
   description: >
     Demand, eligibility, stock, allocation and handoff to delivery (legacy name: Chimney Gate).
     Owner: Team 4 since 2026-06-01. Allocation follows ADR-008. Calls child-registry API v3 only (ADR-006).
