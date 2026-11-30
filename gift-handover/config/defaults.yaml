@@ -4,3 +4,4 @@ gift_handover:
   handoff_cutoff: 2026-12-12      # stock and inbound are counted up to this date (ADR-008)
   registry_api: v3                # ADR-006: all consumers call child-registry v3
   nice_score_endpoint: /v1/children/{id}/classification   # the ACTIVE production rule set decides niceness
+  chimney_less_delivery: "off"    # 1.7.0 (CHIM-57); count of chimney-less households is not known yet
