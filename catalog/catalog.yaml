@@ -1,7 +1,7 @@
 # Service catalog: the effective record of who owns what.
 # Ticket assignees and old team pages are NOT ownership evidence; this file and the ADRs are.
 catalog_version: 7
-updated: 2026-06-01
+updated: 2026-12-03
 services:
   - name: child-registry
     legacy_names: ["Elf Census"]
@@ -27,7 +27,7 @@ services:
     owner_team: team-7
     team_name: Wishlist
     product_owner: clementine
-    tech_lead: wren
+    tech_lead: rufus
     value_stream: gift-fulfilment
     api: contracts/wish-intake.openapi.yaml
     tag_prefix: wish-intake-v
