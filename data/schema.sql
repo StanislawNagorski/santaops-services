@@ -1,5 +1,5 @@
--- SantaOps Nice List ("Santa's list"): synthetic data, SQLite 3.
--- Dates are ISO 8601 text (YYYY-MM-DD). All people, places and IDs are fictional.
+-- SantaOps Nice List ("Santa's list"): SQLite 3.
+-- Dates are ISO 8601 text (YYYY-MM-DD).
 
 PRAGMA foreign_keys = ON;
 

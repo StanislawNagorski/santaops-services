@@ -1,6 +1,6 @@
 # santaops-services
 
-Service code of the fictional Digital Workshop (SantaOps training simulation; no real customer, company or person is depicted).
+Service code of the Digital Workshop (SantaOps).
 
 | Directory | Service | Legacy name |
 |---|---|---|
