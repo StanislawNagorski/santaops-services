@@ -1,6 +1,6 @@
 # Nice List database ("Santa's list")
 
-`nice-list.sqlite` is a synthetic SQLite 3 database for the SantaOps training simulation. Everything in it is fictional.
+`nice-list.sqlite` is a SQLite 3 database.
 The file can be rebuilt at any time from `schema.sql` and `csv/`:
 
 ```
@@ -24,7 +24,7 @@ See `schema.sql` for the exact definitions, constraints and indexes.
 
 | Table | Content |
 |---|---|
-| `child` | canonical child ID `CH-nnnn`, fictional name and region, first season |
+| `child` | canonical child ID `CH-nnnn`, name and region, first season |
 | `child_alias` | alternate (legacy) ID `NP-nnnnn` or other ID, canonical ID, `status` (`effective` or `proposed`), decision reference |
 | `behaviour_event` | `BE-nnnnnn`, child ID as recorded, date, season, category, signed points, `source`, `validity` |
 | `classification_snapshot` | stored result of one past classification run: child, season, algorithm version, evaluation date, score, result, provenance |
