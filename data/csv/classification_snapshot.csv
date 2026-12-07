@@ -1,0 +1,293 @@
+snapshot_id,child_id,season,algorithm_version,evaluation_date,score,result_nice,provenance
+1,CH-0001,2025,1.8.2,2025-12-15,3,1,nice-score 1.8.2 season evaluation
+2,CH-0002,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+3,CH-0003,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+4,CH-0004,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+5,CH-0005,2025,1.8.2,2025-12-15,13,1,nice-score 1.8.2 season evaluation
+6,CH-0006,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+7,CH-0007,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+8,CH-0008,2025,1.8.2,2025-12-15,7,1,nice-score 1.8.2 season evaluation
+9,CH-0009,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+10,CH-0010,2025,1.8.2,2025-12-15,-3,0,nice-score 1.8.2 season evaluation
+11,CH-0011,2025,1.8.2,2025-12-15,2,1,nice-score 1.8.2 season evaluation
+12,CH-0012,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+13,CH-0013,2025,1.8.2,2025-12-15,3,1,nice-score 1.8.2 season evaluation
+14,CH-0014,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+15,CH-0015,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+16,CH-0016,2025,1.8.2,2025-12-15,12,1,nice-score 1.8.2 season evaluation
+17,CH-0017,2025,1.8.2,2025-12-15,-1,0,nice-score 1.8.2 season evaluation
+18,CH-0018,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+19,CH-0019,2025,1.8.2,2025-12-15,-1,0,nice-score 1.8.2 season evaluation
+20,CH-0020,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+21,CH-0021,2025,1.8.2,2025-12-15,1,1,nice-score 1.8.2 season evaluation
+22,CH-0022,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+23,CH-0023,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+24,CH-0024,2025,1.8.2,2025-12-15,3,1,nice-score 1.8.2 season evaluation
+25,CH-0025,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+26,CH-0026,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+27,CH-0027,2025,1.8.2,2025-12-15,-7,0,nice-score 1.8.2 season evaluation
+28,CH-0028,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+29,CH-0029,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+30,CH-0030,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+31,CH-0031,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+32,CH-0032,2025,1.8.2,2025-12-15,1,1,nice-score 1.8.2 season evaluation
+33,CH-0033,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+34,CH-0035,2025,1.8.2,2025-12-15,-1,0,nice-score 1.8.2 season evaluation
+35,CH-0036,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+36,CH-0037,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+37,CH-0038,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+38,CH-0039,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+39,CH-0040,2025,1.8.2,2025-12-15,-4,0,nice-score 1.8.2 season evaluation
+40,CH-0041,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+41,CH-0042,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+42,CH-0043,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+43,CH-0044,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+44,CH-0045,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+45,CH-0046,2025,1.8.2,2025-12-15,-1,0,nice-score 1.8.2 season evaluation
+46,CH-0047,2025,1.8.2,2025-12-15,8,1,nice-score 1.8.2 season evaluation
+47,CH-0048,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+48,CH-0049,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+49,CH-0050,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+50,CH-0051,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+51,CH-0052,2025,1.8.2,2025-12-15,11,1,nice-score 1.8.2 season evaluation
+52,CH-0053,2025,1.8.2,2025-12-15,15,1,nice-score 1.8.2 season evaluation
+53,CH-0054,2025,1.8.2,2025-12-15,-6,0,nice-score 1.8.2 season evaluation
+54,CH-0055,2025,1.8.2,2025-12-15,-4,0,nice-score 1.8.2 season evaluation
+55,CH-0056,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+56,CH-0057,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+57,CH-0058,2025,1.8.2,2025-12-15,-4,0,nice-score 1.8.2 season evaluation
+58,CH-0059,2025,1.8.2,2025-12-15,17,1,nice-score 1.8.2 season evaluation
+59,CH-0060,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+60,CH-0061,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+61,CH-0062,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+62,CH-0063,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+63,CH-0064,2025,1.8.2,2025-12-15,-3,0,nice-score 1.8.2 season evaluation
+64,CH-0065,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+65,CH-0066,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+66,CH-0067,2025,1.8.2,2025-12-15,10,1,nice-score 1.8.2 season evaluation
+67,CH-0068,2025,1.8.2,2025-12-15,13,1,nice-score 1.8.2 season evaluation
+68,CH-0069,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+69,CH-0070,2025,1.8.2,2025-12-15,2,1,nice-score 1.8.2 season evaluation
+70,CH-0071,2025,1.8.2,2025-12-15,11,1,nice-score 1.8.2 season evaluation
+71,CH-0072,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+72,CH-0073,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+73,CH-0074,2025,1.8.2,2025-12-15,7,1,nice-score 1.8.2 season evaluation
+74,CH-0075,2025,1.8.2,2025-12-15,11,1,nice-score 1.8.2 season evaluation
+75,CH-0076,2025,1.8.2,2025-12-15,7,1,nice-score 1.8.2 season evaluation
+76,CH-0077,2025,1.8.2,2025-12-15,2,1,nice-score 1.8.2 season evaluation
+77,CH-0078,2025,1.8.2,2025-12-15,19,1,nice-score 1.8.2 season evaluation
+78,CH-0079,2025,1.8.2,2025-12-15,11,1,nice-score 1.8.2 season evaluation
+79,CH-0080,2025,1.8.2,2025-12-15,-2,0,nice-score 1.8.2 season evaluation
+80,CH-0081,2025,1.8.2,2025-12-15,9,1,nice-score 1.8.2 season evaluation
+81,CH-0082,2025,1.8.2,2025-12-15,6,1,nice-score 1.8.2 season evaluation
+82,CH-0083,2025,1.8.2,2025-12-15,-8,0,nice-score 1.8.2 season evaluation
+83,CH-0084,2025,1.8.2,2025-12-15,12,1,nice-score 1.8.2 season evaluation
+84,CH-0085,2025,1.8.2,2025-12-15,-7,0,nice-score 1.8.2 season evaluation
+85,CH-0086,2025,1.8.2,2025-12-15,-4,0,nice-score 1.8.2 season evaluation
+86,CH-0087,2025,1.8.2,2025-12-15,12,1,nice-score 1.8.2 season evaluation
+87,CH-0088,2025,1.8.2,2025-12-15,-9,0,nice-score 1.8.2 season evaluation
+88,CH-0089,2025,1.8.2,2025-12-15,11,1,nice-score 1.8.2 season evaluation
+89,CH-0090,2025,1.8.2,2025-12-15,5,1,nice-score 1.8.2 season evaluation
+90,CH-0091,2025,1.8.2,2025-12-15,4,1,nice-score 1.8.2 season evaluation
+91,CH-0092,2025,1.8.2,2025-12-15,0,1,nice-score 1.8.2 season evaluation
+92,CH-0093,2025,1.8.2,2025-12-15,13,1,nice-score 1.8.2 season evaluation
+93,CH-0001,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+94,CH-0002,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+95,CH-0003,2026,2.0.0,2026-10-14,3,0,nice-score 2.0.0 nightly production run
+96,CH-0004,2026,2.0.0,2026-10-14,9,1,nice-score 2.0.0 nightly production run
+97,CH-0005,2026,2.0.0,2026-10-14,-3,0,nice-score 2.0.0 nightly production run
+98,CH-0006,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+99,CH-0007,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+100,CH-0008,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+101,CH-0009,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+102,CH-0010,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+103,CH-0011,2026,2.0.0,2026-10-14,-6,0,nice-score 2.0.0 nightly production run
+104,CH-0012,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+105,CH-0013,2026,2.0.0,2026-10-14,-3,1,nice-score 2.0.0 nightly production run
+106,CH-0014,2026,2.0.0,2026-10-14,-10,0,nice-score 2.0.0 nightly production run
+107,CH-0015,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+108,CH-0016,2026,2.0.0,2026-10-14,-8,0,nice-score 2.0.0 nightly production run
+109,CH-0017,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+110,CH-0018,2026,2.0.0,2026-10-14,4,0,nice-score 2.0.0 nightly production run
+111,CH-0019,2026,2.0.0,2026-10-14,10,1,nice-score 2.0.0 nightly production run
+112,CH-0020,2026,2.0.0,2026-10-14,10,1,nice-score 2.0.0 nightly production run
+113,CH-0021,2026,2.0.0,2026-10-14,2,1,nice-score 2.0.0 nightly production run
+114,CH-0022,2026,2.0.0,2026-10-14,13,1,nice-score 2.0.0 nightly production run
+115,CH-0023,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+116,CH-0024,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+117,CH-0025,2026,2.0.0,2026-10-14,4,0,nice-score 2.0.0 nightly production run
+118,CH-0026,2026,2.0.0,2026-10-14,-3,0,nice-score 2.0.0 nightly production run
+119,CH-0027,2026,2.0.0,2026-10-14,11,1,nice-score 2.0.0 nightly production run
+120,CH-0028,2026,2.0.0,2026-10-14,4,0,nice-score 2.0.0 nightly production run
+121,CH-0029,2026,2.0.0,2026-10-14,-5,0,nice-score 2.0.0 nightly production run
+122,CH-0030,2026,2.0.0,2026-10-14,-10,0,nice-score 2.0.0 nightly production run
+123,CH-0031,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+124,CH-0032,2026,2.0.0,2026-10-14,-9,0,nice-score 2.0.0 nightly production run
+125,CH-0033,2026,2.0.0,2026-10-14,9,1,nice-score 2.0.0 nightly production run
+126,CH-0034,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+127,CH-0035,2026,2.0.0,2026-10-14,12,1,nice-score 2.0.0 nightly production run
+128,CH-0036,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+129,CH-0037,2026,2.0.0,2026-10-14,-2,0,nice-score 2.0.0 nightly production run
+130,CH-0038,2026,2.0.0,2026-10-14,3,0,nice-score 2.0.0 nightly production run
+131,CH-0039,2026,2.0.0,2026-10-14,11,1,nice-score 2.0.0 nightly production run
+132,CH-0040,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+133,CH-0041,2026,2.0.0,2026-10-14,-10,0,nice-score 2.0.0 nightly production run
+134,CH-0042,2026,2.0.0,2026-10-14,-6,0,nice-score 2.0.0 nightly production run
+135,CH-0043,2026,2.0.0,2026-10-14,11,1,nice-score 2.0.0 nightly production run
+136,CH-0044,2026,2.0.0,2026-10-14,9,1,nice-score 2.0.0 nightly production run
+137,CH-0045,2026,2.0.0,2026-10-14,2,0,nice-score 2.0.0 nightly production run
+138,CH-0046,2026,2.0.0,2026-10-14,3,0,nice-score 2.0.0 nightly production run
+139,CH-0047,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+140,CH-0048,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+141,CH-0049,2026,2.0.0,2026-10-14,-2,0,nice-score 2.0.0 nightly production run
+142,CH-0050,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+143,CH-0051,2026,2.0.0,2026-10-14,12,1,nice-score 2.0.0 nightly production run
+144,CH-0052,2026,2.0.0,2026-10-14,3,0,nice-score 2.0.0 nightly production run
+145,CH-0053,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+146,CH-0054,2026,2.0.0,2026-10-14,-7,0,nice-score 2.0.0 nightly production run
+147,CH-0055,2026,2.0.0,2026-10-14,-2,0,nice-score 2.0.0 nightly production run
+148,CH-0056,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+149,CH-0057,2026,2.0.0,2026-10-14,1,0,nice-score 2.0.0 nightly production run
+150,CH-0058,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+151,CH-0059,2026,2.0.0,2026-10-14,3,0,nice-score 2.0.0 nightly production run
+152,CH-0060,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+153,CH-0061,2026,2.0.0,2026-10-14,-1,0,nice-score 2.0.0 nightly production run
+154,CH-0062,2026,2.0.0,2026-10-14,-4,0,nice-score 2.0.0 nightly production run
+155,CH-0063,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+156,CH-0064,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+157,CH-0065,2026,2.0.0,2026-10-14,14,1,nice-score 2.0.0 nightly production run
+158,CH-0066,2026,2.0.0,2026-10-14,1,0,nice-score 2.0.0 nightly production run
+159,CH-0067,2026,2.0.0,2026-10-14,10,1,nice-score 2.0.0 nightly production run
+160,CH-0068,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+161,CH-0069,2026,2.0.0,2026-10-14,-4,0,nice-score 2.0.0 nightly production run
+162,CH-0070,2026,2.0.0,2026-10-14,-2,0,nice-score 2.0.0 nightly production run
+163,CH-0071,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+164,CH-0072,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+165,CH-0073,2026,2.0.0,2026-10-14,-9,0,nice-score 2.0.0 nightly production run
+166,CH-0074,2026,2.0.0,2026-10-14,-3,0,nice-score 2.0.0 nightly production run
+167,CH-0075,2026,2.0.0,2026-10-14,10,1,nice-score 2.0.0 nightly production run
+168,CH-0076,2026,2.0.0,2026-10-14,5,1,nice-score 2.0.0 nightly production run
+169,CH-0077,2026,2.0.0,2026-10-14,11,1,nice-score 2.0.0 nightly production run
+170,CH-0078,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+171,CH-0079,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+172,CH-0080,2026,2.0.0,2026-10-14,9,1,nice-score 2.0.0 nightly production run
+173,CH-0081,2026,2.0.0,2026-10-14,6,1,nice-score 2.0.0 nightly production run
+174,CH-0082,2026,2.0.0,2026-10-14,-8,0,nice-score 2.0.0 nightly production run
+175,CH-0083,2026,2.0.0,2026-10-14,15,1,nice-score 2.0.0 nightly production run
+176,CH-0084,2026,2.0.0,2026-10-14,12,1,nice-score 2.0.0 nightly production run
+177,CH-0085,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+178,CH-0086,2026,2.0.0,2026-10-14,14,1,nice-score 2.0.0 nightly production run
+179,CH-0087,2026,2.0.0,2026-10-14,-4,0,nice-score 2.0.0 nightly production run
+180,CH-0088,2026,2.0.0,2026-10-14,4,0,nice-score 2.0.0 nightly production run
+181,CH-0089,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+182,CH-0090,2026,2.0.0,2026-10-14,10,1,nice-score 2.0.0 nightly production run
+183,CH-0091,2026,2.0.0,2026-10-14,4,0,nice-score 2.0.0 nightly production run
+184,CH-0092,2026,2.0.0,2026-10-14,11,1,nice-score 2.0.0 nightly production run
+185,CH-0093,2026,2.0.0,2026-10-14,12,1,nice-score 2.0.0 nightly production run
+186,CH-0094,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+187,CH-0095,2026,2.0.0,2026-10-14,7,1,nice-score 2.0.0 nightly production run
+188,CH-0096,2026,2.0.0,2026-10-14,-10,0,nice-score 2.0.0 nightly production run
+189,CH-0097,2026,2.0.0,2026-10-14,8,1,nice-score 2.0.0 nightly production run
+190,CH-0098,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+191,CH-0099,2026,2.0.0,2026-10-14,0,0,nice-score 2.0.0 nightly production run
+192,CH-0100,2026,2.0.0,2026-10-14,12,1,nice-score 2.0.0 nightly production run
+193,CH-0001,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+194,CH-0002,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+195,CH-0003,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+196,CH-0004,2026,2.1.0,2026-11-10,9,1,nice-score 2.1.0 nightly production run
+197,CH-0005,2026,2.1.0,2026-11-10,-3,0,nice-score 2.1.0 nightly production run
+198,CH-0006,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+199,CH-0007,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+200,CH-0008,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+201,CH-0009,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+202,CH-0010,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+203,CH-0011,2026,2.1.0,2026-11-10,-6,0,nice-score 2.1.0 nightly production run
+204,CH-0012,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+205,CH-0013,2026,2.1.0,2026-11-10,-3,1,nice-score 2.1.0 nightly production run
+206,CH-0014,2026,2.1.0,2026-11-10,-10,0,nice-score 2.1.0 nightly production run
+207,CH-0015,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+208,CH-0016,2026,2.1.0,2026-11-10,-8,0,nice-score 2.1.0 nightly production run
+209,CH-0017,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+210,CH-0018,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+211,CH-0019,2026,2.1.0,2026-11-10,10,1,nice-score 2.1.0 nightly production run
+212,CH-0020,2026,2.1.0,2026-11-10,10,1,nice-score 2.1.0 nightly production run
+213,CH-0021,2026,2.1.0,2026-11-10,2,1,nice-score 2.1.0 nightly production run
+214,CH-0022,2026,2.1.0,2026-11-10,13,1,nice-score 2.1.0 nightly production run
+215,CH-0023,2026,2.1.0,2026-11-10,0,0,nice-score 2.1.0 nightly production run
+216,CH-0024,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+217,CH-0025,2026,2.1.0,2026-11-10,4,0,nice-score 2.1.0 nightly production run
+218,CH-0026,2026,2.1.0,2026-11-10,-3,0,nice-score 2.1.0 nightly production run
+219,CH-0027,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+220,CH-0028,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+221,CH-0029,2026,2.1.0,2026-11-10,-5,0,nice-score 2.1.0 nightly production run
+222,CH-0030,2026,2.1.0,2026-11-10,-10,0,nice-score 2.1.0 nightly production run
+223,CH-0031,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+224,CH-0032,2026,2.1.0,2026-11-10,-9,0,nice-score 2.1.0 nightly production run
+225,CH-0033,2026,2.1.0,2026-11-10,9,1,nice-score 2.1.0 nightly production run
+226,CH-0034,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+227,CH-0035,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+228,CH-0036,2026,2.1.0,2026-11-10,0,0,nice-score 2.1.0 nightly production run
+229,CH-0037,2026,2.1.0,2026-11-10,-2,0,nice-score 2.1.0 nightly production run
+230,CH-0038,2026,2.1.0,2026-11-10,3,0,nice-score 2.1.0 nightly production run
+231,CH-0039,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+232,CH-0040,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+233,CH-0041,2026,2.1.0,2026-11-10,-10,0,nice-score 2.1.0 nightly production run
+234,CH-0042,2026,2.1.0,2026-11-10,-6,0,nice-score 2.1.0 nightly production run
+235,CH-0043,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+236,CH-0044,2026,2.1.0,2026-11-10,9,1,nice-score 2.1.0 nightly production run
+237,CH-0045,2026,2.1.0,2026-11-10,2,0,nice-score 2.1.0 nightly production run
+238,CH-0046,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+239,CH-0047,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+240,CH-0048,2026,2.1.0,2026-11-10,-7,0,nice-score 2.1.0 nightly production run
+241,CH-0049,2026,2.1.0,2026-11-10,-2,0,nice-score 2.1.0 nightly production run
+242,CH-0050,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+243,CH-0051,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+244,CH-0052,2026,2.1.0,2026-11-10,3,0,nice-score 2.1.0 nightly production run
+245,CH-0053,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+246,CH-0054,2026,2.1.0,2026-11-10,-7,0,nice-score 2.1.0 nightly production run
+247,CH-0055,2026,2.1.0,2026-11-10,-6,0,nice-score 2.1.0 nightly production run
+248,CH-0056,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+249,CH-0057,2026,2.1.0,2026-11-10,9,1,nice-score 2.1.0 nightly production run
+250,CH-0058,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+251,CH-0059,2026,2.1.0,2026-11-10,3,0,nice-score 2.1.0 nightly production run
+252,CH-0060,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+253,CH-0061,2026,2.1.0,2026-11-10,-1,0,nice-score 2.1.0 nightly production run
+254,CH-0062,2026,2.1.0,2026-11-10,-4,0,nice-score 2.1.0 nightly production run
+255,CH-0063,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+256,CH-0064,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+257,CH-0065,2026,2.1.0,2026-11-10,14,1,nice-score 2.1.0 nightly production run
+258,CH-0066,2026,2.1.0,2026-11-10,1,0,nice-score 2.1.0 nightly production run
+259,CH-0067,2026,2.1.0,2026-11-10,10,1,nice-score 2.1.0 nightly production run
+260,CH-0068,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+261,CH-0069,2026,2.1.0,2026-11-10,-10,0,nice-score 2.1.0 nightly production run
+262,CH-0070,2026,2.1.0,2026-11-10,0,0,nice-score 2.1.0 nightly production run
+263,CH-0071,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+264,CH-0072,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+265,CH-0073,2026,2.1.0,2026-11-10,-9,0,nice-score 2.1.0 nightly production run
+266,CH-0074,2026,2.1.0,2026-11-10,-7,0,nice-score 2.1.0 nightly production run
+267,CH-0075,2026,2.1.0,2026-11-10,10,1,nice-score 2.1.0 nightly production run
+268,CH-0076,2026,2.1.0,2026-11-10,5,1,nice-score 2.1.0 nightly production run
+269,CH-0077,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+270,CH-0078,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+271,CH-0079,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+272,CH-0080,2026,2.1.0,2026-11-10,9,1,nice-score 2.1.0 nightly production run
+273,CH-0081,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+274,CH-0082,2026,2.1.0,2026-11-10,-8,0,nice-score 2.1.0 nightly production run
+275,CH-0083,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+276,CH-0084,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+277,CH-0085,2026,2.1.0,2026-11-10,6,1,nice-score 2.1.0 nightly production run
+278,CH-0086,2026,2.1.0,2026-11-10,14,1,nice-score 2.1.0 nightly production run
+279,CH-0087,2026,2.1.0,2026-11-10,-4,0,nice-score 2.1.0 nightly production run
+280,CH-0088,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+281,CH-0089,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+282,CH-0090,2026,2.1.0,2026-11-10,10,1,nice-score 2.1.0 nightly production run
+283,CH-0091,2026,2.1.0,2026-11-10,4,0,nice-score 2.1.0 nightly production run
+284,CH-0092,2026,2.1.0,2026-11-10,11,1,nice-score 2.1.0 nightly production run
+285,CH-0093,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run
+286,CH-0094,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+287,CH-0095,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+288,CH-0096,2026,2.1.0,2026-11-10,-10,0,nice-score 2.1.0 nightly production run
+289,CH-0097,2026,2.1.0,2026-11-10,8,1,nice-score 2.1.0 nightly production run
+290,CH-0098,2026,2.1.0,2026-11-10,0,0,nice-score 2.1.0 nightly production run
+291,CH-0099,2026,2.1.0,2026-11-10,7,1,nice-score 2.1.0 nightly production run
+292,CH-0100,2026,2.1.0,2026-11-10,12,1,nice-score 2.1.0 nightly production run

@@ -1,0 +1,7 @@
+alias_id,canonical_id,status,effective_from,decision_ref,note
+CH-0059,CH-0058,proposed,,REG-102,Awaiting parent confirmation
+NP-20417,CH-0058,effective,2026-03-01,ADR-002,"Registry merge, retroactive for all records"
+NP-31906,CH-0007,effective,2026-03-01,ADR-002,"Registry merge, retroactive for all records"
+NP-40283,CH-0031,effective,2026-03-01,ADR-002,"Registry merge, retroactive for all records"
+NP-52761,CH-0064,effective,2026-03-01,ADR-002,"Registry merge, retroactive for all records"
+NP-63150,CH-0079,effective,2026-03-01,ADR-002,"Registry merge, retroactive for all records"

@@ -1,0 +1,5 @@
+shipment_id,gift_id,qty,eta,status,supplier
+SH-01,G-001,2,2026-12-09,in_transit,Aurora Gadgets Guild
+SH-02,G-001,4,2026-12-18,in_transit,Aurora Gadgets Guild
+SH-03,G-001,3,2026-12-02,received,Aurora Gadgets Guild
+SH-04,G-003,30,2026-12-10,in_transit,Aurora Gadgets Guild

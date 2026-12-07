@@ -1,0 +1,16 @@
+gift_id,name,category,class,active,note
+G-001,SkyElf Pro 4K Drone,drone,premium,1,
+G-002,SkyElf Mini Drone,drone,standard,1,
+G-003,SkyElf Spare Battery Pack,accessory,standard,1,
+G-004,Wooden Train Set,toy,standard,1,
+G-005,Snow Globe Orchestra,toy,standard,1,
+G-006,Plush Reindeer,plush,standard,1,
+G-007,Robot Elf Kit,building,standard,1,
+G-008,Telescope Junior,science,standard,1,
+G-009,Cocoa Chemistry Lab,science,standard,1,
+G-010,Ice Skates,sport,standard,1,
+G-011,Picture Atlas of the North,book,standard,1,
+G-012,Castle Bricks Set,building,standard,1,
+G-013,Hover Sled Deluxe,sport,premium,1,
+G-014,Aurora Music Box,music,standard,1,
+G-015,Talking Snowman,toy,standard,0,discontinued 2026-06
