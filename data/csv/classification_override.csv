@@ -1,0 +1,6 @@
+override_id,child_id,decision,approved_by,approver_role,approval_ref,approved_on,effective_from,effective_to,status,status_changed,note
+OV-01,CH-0021,nice,Santa Claus,Business stakeholder,SC-2026-007,2026-09-30,2026-10-01,2026-12-31,approved,,Approved by the business stakeholder.
+OV-02,CH-0066,nice,Alder Evergreen,Acting Head of NP Technology (acting NLRB chair),NLRB-2026-014,2026-11-30,2026-12-01,,approved,,Approved under ADR-004 Amendment A1.
+OV-03,CH-0013,nice,Fennimore Tinseltoe,Head of NP Technology (NLRB chair),NLRB-2026-009,2026-09-14,2026-09-15,2026-11-30,approved,,Time-boxed override.
+OV-04,CH-0087,nice,Poppy Thistledown,Operations Manager (Gnome Ops),,,2026-11-30,,rejected,2026-12-01,Requested by operations; approver not authorised.
+OV-05,CH-0049,nice,Fennimore Tinseltoe,Head of NP Technology (NLRB chair),NLRB-2026-011,2026-10-19,2026-10-20,,revoked,2026-11-05,Revoked by the approver.
